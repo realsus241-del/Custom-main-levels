@@ -1,0 +1,31 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "version": "v1.0.0",
+    "id": "yourname.custom-main-levels",
+    "name": "Custom Main Levels",
+    "developer": "YourName",
+    "description": "Add your favorite custom levels to the main level select!",
+    "dependencies": {
+        "geode.node-ids": ">=v1.24.0"
+    },
+    "settings": {
+        "show-first": {
+            "type": "bool",
+            "name": "Show Before Official Levels",
+            "description": "Put custom levels before Stereo Madness instead of after the last official level.",
+            "default": false
+        },
+        "direct-play": {
+            "type": "bool",
+            "name": "Play Directly",
+            "description": "Start the level straight from level select when possible. Turn off to open the level page first.",
+            "default": true
+        }
+    }
+}
